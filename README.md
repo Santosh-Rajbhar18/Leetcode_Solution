@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Matrix
 |  |
@@ -24,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
@@ -36,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 ## String
 |  |
@@ -68,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -77,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
