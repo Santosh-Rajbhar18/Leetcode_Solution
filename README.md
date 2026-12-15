@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -29,11 +30,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0344-reverse-string) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
+| [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 ## String
 |  |
 | ------- |
@@ -62,4 +65,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
