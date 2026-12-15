@@ -36,10 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -52,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
+## Stack
+|  |
+| ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
