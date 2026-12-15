@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Math
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Dynamic Programming
 |  |
