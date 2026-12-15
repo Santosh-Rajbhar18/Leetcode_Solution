@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
+## String
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
