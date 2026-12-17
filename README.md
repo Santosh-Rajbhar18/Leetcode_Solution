@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
@@ -93,4 +95,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
