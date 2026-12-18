@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
 ## Two Pointers
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
+| [0367-valid-perfect-square](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Pigeonhole Principle
