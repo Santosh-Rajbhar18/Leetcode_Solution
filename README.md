@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [1901-find-a-peak-element-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1901-find-a-peak-element-ii) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2643-row-with-maximum-ones](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2643-row-with-maximum-ones) |
 ## Hash Table
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0074-search-a-2d-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
+| [1901-find-a-peak-element-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1901-find-a-peak-element-ii) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2643-row-with-maximum-ones](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2643-row-with-maximum-ones) |
 ## Math
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1901-find-a-peak-element-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1901-find-a-peak-element-ii) |
 ## Pigeonhole Principle
 |  |
 | ------- |
