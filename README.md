@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0875-koko-eating-bananas) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1901-find-a-peak-element-ii) |
