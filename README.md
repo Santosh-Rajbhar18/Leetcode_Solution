@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Matrix
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 ## Enumeration
 |  |
@@ -161,4 +164,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0724-find-pivot-index) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
