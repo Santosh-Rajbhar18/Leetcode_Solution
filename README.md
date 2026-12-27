@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0118-pascals-triangle) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0074-search-a-2d-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1572-matrix-diagonal-sum) |
 | [1901-find-a-peak-element-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1901-find-a-peak-element-ii) |
