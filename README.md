@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0074-search-a-2d-matrix) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0119-pascals-triangle-ii) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
 ## Counting
 |  |
