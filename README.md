@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 ## Matrix
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0344-reverse-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 ## Enumeration
 |  |
