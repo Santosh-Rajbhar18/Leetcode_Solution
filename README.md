@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
+| [2235-add-two-integers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2235-add-two-integers) |
 ## Two Pointers
 |  |
 | ------- |
