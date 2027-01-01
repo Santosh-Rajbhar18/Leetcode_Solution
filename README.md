@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
+| [0410-split-array-largest-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0724-find-pivot-index) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0119-pascals-triangle-ii) |
+| [0410-split-array-largest-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -197,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0724-find-pivot-index) |
 ## Divide and Conquer
 |  |
@@ -219,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0075-sort-colors) |
+## Greedy
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
