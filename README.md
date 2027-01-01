@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0371-sum-of-two-integers) |
 | [0509-fibonacci-number](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0509-fibonacci-number) |
+| [1903-largest-odd-number-in-string](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1903-largest-odd-number-in-string) |
 | [2235-add-two-integers](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/2235-add-two-integers) |
 ## Two Pointers
 |  |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Simulation
 |  |
@@ -227,4 +229,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/0410-split-array-largest-sum) |
+| [1903-largest-odd-number-in-string](https://github.com/Santosh-Rajbhar18/Leetcode_Solution/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
